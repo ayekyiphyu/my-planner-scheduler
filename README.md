@@ -41,3 +41,11 @@ planner-2027-storefront/
 ## Deployment Guide
 - **Frontend (`apps/web`):** Deploy directly to **Vercel** (set Root Directory to `apps/web` and `NEXT_PUBLIC_API_URL` to your NestJS URL).
 - **Backend (`apps/api`):** Deploy to **Railway**, **Render**, **Fly.io**, or **AWS ECS/Cloud Run** (NestJS runs as a persistent Node server so PayPay webhooks and Redis connections execute reliably without serverless cold-start timeouts).
+
+
+### Demo Image 
+
+<img width="1440" height="1000" alt="screenshot" src="https://github.com/user-attachments/assets/c5b8ad8e-ecc8-4ab8-940f-e2ee0f6de228" />
+
+
+
